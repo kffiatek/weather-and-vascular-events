@@ -1,0 +1,17 @@
+# Deny by default; only the explicitly reviewed root files are intended.
+*
+!/.gitignore
+!/DATA_AVAILABILITY.md
+!/LICENSE
+!/METHODS_COVERAGE.md
+!/Portable_Advanced_Models.py
+!/Portable_Extended_Models.py
+!/Portable_Heterogeneity_and_Allocation.py
+!/Portable_Historical_Development_and_Lag.py
+!/Portable_Historical_Diagnostics.py
+!/Portable_Historical_Models.py
+!/Portable_NB2_and_Cluster_Inference.py
+!/Portable_Primary_Models.py
+!/README.md
+!/requirements-hashed.txt
+!/requirements-locked.txt
